@@ -10,8 +10,8 @@ Hosted alongside `krea2_omni_v1.safetensors` in `cebeuq/krea-2-omni-v1/realism_a
 
 | File | Role | Rank | Precision | Size | SHA-256 | Recommended Strength |
 | --- | --- | ---: | --- | ---: | --- | ---: |
-| `larp_realism.safetensors` | Photo-trained realism base LoRA (7,483 captioned real photos, all 256 DiT linears, trigger-free) | 384 | BF16 | 2.55 GiB (`2,742,353,672` B) | `c1b2ddacc87734bf8618f7db661385c13d6a5fdc2fd28733f3d1152f02cfc504` | `1.0` |
-| `larp_deslop.safetensors` | Optional lightweight anti-slop refinement LoRA stacked on `larp_realism` (224 DiT block linears) | 32 | BF16 | 204.8 MiB (`214,752,360` B) | `73a95c745cfe2e070692d7dbadad4ad7b7bda00f5da049017671bc8e170e2c1d` | `1.0` |
+| `larp_realism.safetensors` | Photo-trained realism base LoRA (7,483 captioned real photos, all 256 DiT linears, trigger-free) | 384 | BF16 | 2.55 GiB (`2,742,353,416` B) | `f61aed9439b4de0304097682bf469fe11df8c5f9d725c7d5de42cbf526f470fd` | `1.0` |
+| `larp_deslop.safetensors` | Optional lightweight anti-slop refinement LoRA stacked on `larp_realism` (224 DiT block linears) | 32 | BF16 | 204.8 MiB (`214,750,336` B) | `8761d3208e9975ce672f9fd8713bb25168a0e1d85b2d4642440ff0de5b63cb20` | `1.0` |
 
 ### What each layer does
 

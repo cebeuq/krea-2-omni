@@ -35,8 +35,8 @@ library_name: comfyui
 | Property | Value |
 |---|---|
 | **Release file** | `krea2_omni_v1.safetensors` |
-| **File size** | `858,839,136` bytes (`~819 MiB`) |
-| **SHA-256** | `7ac245cad1175d2fd894def2d3e59bb774e73d11eddf223228fc6c0fb8532d84` |
+| **File size** | `858,839,088` bytes (`~819 MiB`) |
+| **SHA-256** | `38c5f6cec18314a96876ae557f0c3883a461191da79b1fb38e25652c46b3e7dd` |
 | **Adapter architecture** | Rank-128 BF16 LoRA on all 8 linear layers (`wq, wk, wv, gate, wo, mlp.gate, mlp.up, mlp.down`) × 28 DiT blocks (`448` tensors, `429,391,872` parameters) |
 | **Trained on** | `krea/Krea-2-Raw` + frozen `Qwen/Qwen3-VL-4B-Instruct` |
 | **Recommended serving base** | `krea/Krea-2-Turbo` (8 steps, Euler `simple`, shift `1.15`, CFG `1.0`) — also compatible with `krea/Krea-2-Raw` (28 steps, CFG `4.0`) and realism LoRAs |
@@ -51,8 +51,8 @@ For unretouched, straight-off-the-phone photographic realism (used across all sh
 
 | File | Role | Rank | Size | SHA-256 | Strength |
 |---|---|---:|---:|---|---:|
-| `realism_addon/larp_realism.safetensors` | Photo-trained realism base LoRA (7,483 real photos, trigger-free) | 384 | `2.55 GiB` | `c1b2ddacc87734bf8618f7db661385c13d6a5fdc2fd28733f3d1152f02cfc504` | `1.0` |
-| `realism_addon/larp_deslop.safetensors` | Optional lightweight anti-slop refinement add-on stacked on `larp_realism` | 32 | `204.8 MiB` | `73a95c745cfe2e070692d7dbadad4ad7b7bda00f5da049017671bc8e170e2c1d` | `1.0` |
+| `realism_addon/larp_realism.safetensors` | Photo-trained realism base LoRA (7,483 real photos, trigger-free) | 384 | `2.55 GiB` | `f61aed9439b4de0304097682bf469fe11df8c5f9d725c7d5de42cbf526f470fd` | `1.0` |
+| `realism_addon/larp_deslop.safetensors` | Optional lightweight anti-slop refinement add-on stacked on `larp_realism` | 32 | `204.8 MiB` | `8761d3208e9975ce672f9fd8713bb25168a0e1d85b2d4642440ff0de5b63cb20` | `1.0` |
 
 **Stacking order:** `Krea 2 Turbo` → `larp_realism (1.0)` → `larp_deslop (1.0)` → `krea2_omni_v1 (1.0)` → `Krea2OmniConditioning`. Pair with detailed camera-grounded photography prompts (such as [promptlibrary.space](https://promptlibrary.space)) for best results.
 

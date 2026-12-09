@@ -2,7 +2,7 @@
 
 **Turning a 12.8B Text-to-Image Diffusion Transformer into a Unified Multi-Image Editor, Multi-Reference Swapper, and Subject Composer**
 
-*Author: [cebeuq](https://github.com/cebeuq) · Checkpoint: `krea2_omni_v1.safetensors` (SHA-256 `7ac245ca...`)*
+*Author: [cebeuq](https://github.com/cebeuq) · Checkpoint: `krea2_omni_v1.safetensors` (SHA-256 `38c5f6ce...`)*
 
 ---
 

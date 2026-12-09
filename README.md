@@ -32,7 +32,7 @@ This repository contains:
 
 ## Headline Numbers
 
-Measured on strictly held-out sealed test sets (WebFace42M ViT-L never seen in training) under matched `in_place` routing for **Krea 2 Omni v1** (SHA-256 `7ac245ca...`):
+Measured on strictly held-out sealed test sets (WebFace42M ViT-L never seen in training) under matched `in_place` routing for **Krea 2 Omni v1** (SHA-256 `38c5f6ce...`):
 
 | Evaluation | Metric | **Krea 2 Omni v1** | Notes |
 |---|---|---:|---|

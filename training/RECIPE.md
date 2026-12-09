@@ -1,6 +1,6 @@
 # Training Recipe — Krea 2 Omni v1
 
-This document records the exact architecture, data pools, loss terms, and optimization schedule that produced **Krea 2 Omni v1** (`krea2_omni_v1.safetensors`, SHA-256 `7ac245cad1175d2fd894def2d3e59bb774e73d11eddf223228fc6c0fb8532d84`).
+This document records the exact architecture, data pools, loss terms, and optimization schedule that produced **Krea 2 Omni v1** (`krea2_omni_v1.safetensors`, SHA-256 `38c5f6cec18314a96876ae557f0c3883a461191da79b1fb38e25652c46b3e7dd`).
 
 ---
 
@@ -11,7 +11,7 @@ This document records the exact architecture, data pools, loss terms, and optimi
 | **Training base** | `krea/Krea-2-Raw` (12,820,073,036 params; 28 single-stream blocks, width 6,144, 48 Q / 12 KV heads, BF16) |
 | **Serving base** | `krea/Krea-2-Turbo` (8-step Euler `simple`, shift `1.15`, CFG `1.0`, BF16; compatible with upstream realism LoRAs) |
 | **Text encoder** | `Qwen/Qwen3-VL-4B-Instruct` (4.44B; frozen, language model quantized 4-bit NF4 during training, vision tower BF16) |
-| **Adapter** | Rank-128 BF16 LoRA on **all 8 linear layers of all 28 DiT blocks** (`attn.{wq,wk,wv,gate,wo}`, `mlp.{gate,up,down}` = 224 layers, 448 tensors, **429,391,872** trainable parameters, `858,839,136` bytes). `TextFusionTransformer`, `first`/`last`, time MLP, and norms stay frozen. |
+| **Adapter** | Rank-128 BF16 LoRA on **all 8 linear layers of all 28 DiT blocks** (`attn.{wq,wk,wv,gate,wo}`, `mlp.{gate,up,down}` = 224 layers, 448 tensors, **429,391,872** trainable parameters, `858,839,088` bytes). `TextFusionTransformer`, `first`/`last`, time MLP, and norms stay frozen. |
 | **Zero-ref invariance** | Adapter strength is `1.0` when ≥ 1 reference image is attached and `0.0` with no images (`noref_maxabs = 0.0` verified at every checkpoint). |
 
 ---
